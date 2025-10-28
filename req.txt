@@ -1,0 +1,23 @@
+# Core dependencies - pinned to stable 1.1.x versions
+python-dotenv>=1.0.0
+livekit>=1.0.0
+livekit-agents>=1.1.0,<1.2.0
+
+# LiveKit plugins - pinned to 1.1.x for compatibility
+livekit-plugins-deepgram>=1.1.0,<1.2.0
+livekit-plugins-cartesia>=1.1.0,<1.2.0
+livekit-plugins-silero>=1.1.0,<1.2.0
+livekit-plugins-openai>=1.1.0,<1.2.0
+livekit-plugins-noise-cancellation>=0.2
+livekit-plugins-turn-detector>=0.3
+
+# ML/AI dependencies
+numpy>=2.0
+torch>=2.0
+torchaudio>=2.0
+transformers>=4.30
+
+# Additional utilities
+asyncio-mqtt>=0.16.0
+aiohttp>=3.8.0 
+onnxruntime>=1.18,<1.24
